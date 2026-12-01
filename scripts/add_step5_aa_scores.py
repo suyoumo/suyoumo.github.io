@@ -460,7 +460,6 @@ Claude Sonnet 5.5:53
 Muse Wonder Full:49
 Qwen4-Max:45
 Claude Opus 5:45
-Step 5:44
 Muse Wonder:39
 Kimi K3.1 Pro:37
 Hy4:33
@@ -575,7 +574,6 @@ MiniMax-M3.1-Flash:79
 Qwen3.8-Flash-Next:79
 MiniMax-M3:79
 Step 5 Preview:76
-Step 5:76
 Step 3.7 Flash:75
 MiMo-V2.6-Flash:73
 ''',
@@ -656,7 +654,6 @@ GLM-5.3:41
 GPT-5.6 Sol:40
 Qwen3.8-Max-0902:39
 Hy4:38
-Step 5:44
 MiMo-V2.6-Pro:35
 GPT-5.6 Terra:34
 Ling-3.1-Flash-1019:33
@@ -696,7 +693,6 @@ Muse Wonder Full:37
 Kimi K3.1 Pro:34
 Muse Wonder:26
 Qwen4-Max:23
-Step 5:23
 Claude Haiku 5.5:20
 Muse Ember:20
 ERNIE 5.5 Flash Preview:13
