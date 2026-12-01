@@ -679,6 +679,51 @@ $llm-radius-ctl: 10px;
   }
 }
 
+// Month switcher: one chip per archived snapshot, the current month rendered
+// as a non-clickable active chip.
+.llm-monthly-months {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.llm-monthly-months-label {
+  color: $gray;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-right: 2px;
+}
+
+.llm-month-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border: 1px solid $llm-line;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: $gray;
+  font-size: 0.78rem;
+  font-weight: 800;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    border-color: rgba(196, 90, 60, 0.35);
+    background: rgba(196, 90, 60, 0.06);
+    color: $primary;
+  }
+
+  &.is-active {
+    border-color: transparent;
+    background: $primary;
+    color: #fff;
+    cursor: default;
+  }
+}
+
 // Two variants of every monthly board: "full" ranks every model, "ex" leaves
 // the post-trained models out entirely so they occupy no rank position. The
 // page shows "ex" until the reader asks for the full board, then the toggle

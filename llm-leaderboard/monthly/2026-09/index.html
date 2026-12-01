@@ -22,8 +22,13 @@ permalink: /llm-leaderboard/monthly/2026-09/
         <span>更新于 {{ monthly.as_of }}</span>
         <span>对局得分率排名</span>
       </div>
-      <div class="llm-monthly-history">
-        <a class="llm-monthly-history-link" href="{{ '/llm-leaderboard/monthly/2026-08/' | relative_url }}">查看 8 月榜单 →</a>
+      <div class="llm-monthly-months" role="navigation" aria-label="切换月份">
+        <span class="llm-monthly-months-label">月份</span>
+        <a class="llm-month-chip" href="{{ '/llm-leaderboard/monthly/2026-08/' | relative_url }}">8 月</a>
+        <span class="llm-month-chip is-active" aria-current="page">9 月</span>
+        <a class="llm-month-chip" href="{{ '/llm-leaderboard/monthly/2026-10/' | relative_url }}">10 月</a>
+        <a class="llm-month-chip" href="{{ '/llm-leaderboard/monthly/2026-11/' | relative_url }}">11 月</a>
+        <a class="llm-month-chip" href="{{ '/llm-leaderboard/monthly/' | relative_url }}">12 月</a>
       </div>
     </header>
 
