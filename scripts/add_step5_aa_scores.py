@@ -100,6 +100,7 @@ DeepSeek-V4-Pro-0813:1252
 Nanbeige4.3-33B:1162
 MiniMax-M3:1089
 Hunyuan 3:949
+Step 5:1479
 ''',
     'aa_lcr_v1_1': '''
 Kimi K3:89
@@ -165,6 +166,7 @@ Qwen3.8-Flash-Next:24
 Muse Ember:21
 Qwen3.8-27B:17
 Nanbeige4.3-33B:12
+Step 5:50
 ''',
     'aa_omniscience_non_hallucination': '''
 Gemini 4 Argon:96
@@ -201,6 +203,7 @@ Hy4:11
 MiniMax-M3:9
 MiniMax-M3.1-Flash:6
 DeepSeek-V4-Pro-0813:6
+Step 5:64
 ''',
     'automation_bench_aa': '''
 Gemini 4 Neon:79
@@ -239,6 +242,7 @@ Qwen3.8-27B:48
 Claude Haiku 5.5:35
 MiniMax-M3:21
 Hunyuan 3:18
+Step 5:65
 ''',
     'code2video_aa': '''
 Claude Opus 5.5:1536
@@ -349,6 +353,7 @@ Qwen3.8-27B:15
 Mistral Large 4~Medium:13
 Step 5 Preview:12
 Nanbeige4.3-33B:11
+Step 5:25
 ''',
     'gdp_pdf': '''
 Muse Wonder Full:33
@@ -406,6 +411,7 @@ MiMo-V2.6-Flash:9
 Qwen3.7-Max:9
 MiniMax-M2.7:6
 Qwen3.5-397B-A17B:12
+Step 5:18
 ''',
     'gdpval_aa_v2': '''
 Claude Opus 5.5:1866
@@ -553,6 +559,7 @@ Muse Spark 1.3:14
 ERNIE 5.5 Flash Preview:13
 MiMo-V2.6-Pro:12
 GLM-5.3-Flash:12
+Step 5:33
 ''',
     'mmmu_pro': '''
 GPT-6.2 Astra:89
@@ -576,6 +583,7 @@ MiniMax-M3:79
 Step 5 Preview:76
 Step 3.7 Flash:75
 MiMo-V2.6-Flash:73
+Step 5:76
 ''',
     'terminal_bench_4_0_aa': '''
 Kimi K3.1 Pro:67
@@ -718,6 +726,11 @@ Qwen3.8-27B:0
 ''',
 }
 
+# Models the report introduces that the leaderboard does not carry yet.
+NEW_MODELS = {
+    'Step 5': {'company': 'StepFun', 'mode': '', 'released': '2026-11-20'},
+}
+
 MODE_PREF = {
     'Claude Fable 5.2': ['Max', 'xHigh', 'High'],
     'Claude Opus 5.5': ['Max with fallback'],
@@ -785,6 +798,12 @@ def main():
             head, value = line.strip().rsplit(':', 1)
             model, _, mode = head.partition('~')
             pool = by_model.get(model)
+            if not pool and model in NEW_MODELS:
+                spec = NEW_MODELS[model]
+                row = {'company': spec['company'], 'model': model, 'mode': spec['mode'],
+                       'released': spec['released'], 'sources': [], 'scores': {}}
+                data['rows'].append(row)
+                by_model[model] = pool = [row]
             if not pool:
                 unmatched.append(model)
                 continue
