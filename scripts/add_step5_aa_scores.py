@@ -101,6 +101,8 @@ Nanbeige4.3-33B:1162
 MiniMax-M3:1089
 Hunyuan 3:949
 Step 5:1479
+ERNIE 5.5 Flash Preview:1474
+
 ''',
     'aa_lcr_v1_1': '''
 Kimi K3:89
@@ -315,6 +317,8 @@ GLM-5.3-Flash:25
 DeepSeek-V4-Pro-0813:24
 Nanbeige4.3-33B:16
 Qwen3.8-27B:4
+Step 5:47
+
 ''',
     'frontiercode_2_0': '''
 Claude Fable 5.2~Max:49
@@ -493,6 +497,8 @@ Mistral Large 4~Medium:14
 Hunyuan 3:12
 Ling-3.2-air:11
 Nanbeige4.3-33B:7
+Step 5:44
+
 ''',
     'harvey_lab_aa': '''
 GPT-6.2 Astra:15
@@ -723,6 +729,8 @@ Step 5 Preview:2
 Nanbeige4.3-33B:1
 MiniMax-M3:0
 Qwen3.8-27B:0
+Step 5:23
+
 ''',
 }
 
