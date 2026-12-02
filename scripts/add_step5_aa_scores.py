@@ -668,6 +668,7 @@ GLM-5.3:41
 GPT-5.6 Sol:40
 Qwen3.8-Max-0902:39
 Hy4:38
+Step 5:44
 MiMo-V2.6-Pro:35
 GPT-5.6 Terra:34
 Ling-3.1-Flash-1019:33
