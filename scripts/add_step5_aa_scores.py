@@ -132,6 +132,9 @@ Hunyuan 3:79
 Grok 4.7:78
 MiMo-V2.6-Flash:77
 Step 3.7 Flash:74
+Muse Wonder Full:84
+Claude Opus 5:79
+
 ''',
     'aa_omniscience_accuracy': '''
 Claude Fable 5.2~Max:79
@@ -169,6 +172,8 @@ Muse Ember:21
 Qwen3.8-27B:17
 Nanbeige4.3-33B:12
 Step 5:50
+Grok 4.7:43
+
 ''',
     'aa_omniscience_non_hallucination': '''
 Gemini 4 Argon:96
@@ -416,6 +421,8 @@ Qwen3.7-Max:9
 MiniMax-M2.7:6
 Qwen3.5-397B-A17B:12
 Step 5:18
+Step 5 Preview:15
+
 ''',
     'gdpval_aa_v2': '''
 Claude Opus 5.5:1866
@@ -498,6 +505,8 @@ Hunyuan 3:12
 Ling-3.2-air:11
 Nanbeige4.3-33B:7
 Step 5:44
+DeepSeek-V4-Pro-0813:20
+Mistral Large 3:15
 
 ''',
     'harvey_lab_aa': '''
@@ -566,6 +575,10 @@ ERNIE 5.5 Flash Preview:13
 MiMo-V2.6-Pro:12
 GLM-5.3-Flash:12
 Step 5:33
+Gemini 4 Hydrogen:21
+Gemini 4 Carbon:19
+MiMo-V2.6-Flash:12
+
 ''',
     'mmmu_pro': '''
 GPT-6.2 Astra:89
@@ -590,6 +603,8 @@ Step 5 Preview:76
 Step 3.7 Flash:75
 MiMo-V2.6-Flash:73
 Step 5:76
+Qwen3.8-27B:76
+
 ''',
     'terminal_bench_4_0_aa': '''
 Kimi K3.1 Pro:67
@@ -644,6 +659,8 @@ MiniMax-M3:2
 Hunyuan 3:1
 Qwen3.5-397B-A17B:0
 MiniMax-M2.7:0
+ERNIE 5.5 Flash Preview:30
+
 ''',
     'terminal_bench_4_1_cheating_adjusted': '''
 Kimi K3.1 Pro:68
@@ -691,6 +708,10 @@ Qwen3.8-27B:6
 MiniMax-M3:2
 Qwen3.7-Plus:1
 Hunyuan 3:1
+Claude Fable 5.1:56
+Step 5 Preview:34
+DeepSeek-V4-Pro-0813:14
+
 ''',
     'terminal_bench_science_0_1': '''
 GPT-6.2 Astra:78
