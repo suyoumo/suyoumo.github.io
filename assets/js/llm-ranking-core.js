@@ -88,7 +88,11 @@ window.LLMCore = (function () {
             var base = bk.slice(0, -3);
             if (sm[mkA].hasOwnProperty(bk) && sm[mkB].hasOwnProperty(bk)) sharedBench.push(bk);
             else if (sm[mkA].hasOwnProperty(base) && sm[mkB].hasOwnProperty(base)) sharedBench.push(base);
-          } else if (validKeys.indexOf(bk + '_aa') === -1 && sm[mkA].hasOwnProperty(bk) && sm[mkB].hasOwnProperty(bk)) {
+          } else if (bk.slice(-10) === '_mmversion') {
+            var mbase = bk.slice(0, -10);
+            if (sm[mkA].hasOwnProperty(bk) && sm[mkB].hasOwnProperty(bk)) sharedBench.push(bk);
+            else if (sm[mkA].hasOwnProperty(mbase) && sm[mkB].hasOwnProperty(mbase)) sharedBench.push(mbase);
+          } else if (validKeys.indexOf(bk + '_mmversion') === -1 && validKeys.indexOf(bk + '_aa') === -1 && sm[mkA].hasOwnProperty(bk) && sm[mkB].hasOwnProperty(bk)) {
             sharedBench.push(bk);
           }
         });
