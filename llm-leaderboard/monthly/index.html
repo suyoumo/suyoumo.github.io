@@ -6,7 +6,7 @@ permalink: /llm-leaderboard/monthly/
 
 {% assign monthly = site.data.llm_monthly_rankings %}
 
-<section class="llm-monthly-page">
+<section class="llm-monthly-page{% if monthly.game_agent_bench %} has-three-boards{% endif %}">
   <div class="llm-monthly-shell">
     <div class="llm-monthly-topline">
       <a class="llm-monthly-back" href="{{ '/llm-leaderboard/' | relative_url }}">← 返回 LLMLeadBoard</a>
@@ -90,7 +90,7 @@ permalink: /llm-leaderboard/monthly/
         {% endfor %}
       </div>
 
-      <div class="llm-monthly-grid">
+      <div class="llm-monthly-grid{% if monthly.game_agent_bench %} is-three-cols{% endif %}">
         <article class="llm-monthly-card">
           <div class="llm-monthly-card-head">
             <div>
@@ -202,6 +202,52 @@ permalink: /llm-leaderboard/monthly/
             <span class="llm-monthly-export-msg" aria-live="polite"></span>
           </div>
         </article>
+
+        {% if monthly.game_agent_bench %}
+        {% assign gab = monthly.game_agent_bench %}
+        <article class="llm-monthly-card is-game-bench">
+          <div class="llm-monthly-card-head">
+            <div>
+              <span class="llm-monthly-eyebrow">{{ gab.eyebrow }}</span>
+              <h2><a href="{{ gab.url }}" target="_blank" rel="noopener">{{ gab.title }} ↗</a></h2>
+            </div>
+            <span class="llm-monthly-card-count">{{ gab.models | size }} MODELS</span>
+          </div>
+          <div class="llm-monthly-table-wrap">
+            <table class="llm-monthly-table">
+              <thead>
+                <tr><th>排名</th><th>模型</th><th class="llm-monthly-vendor-col">厂商</th><th class="llm-monthly-score">得分</th><th class="llm-monthly-date-col">发布日期</th></tr>
+              </thead>
+              <tbody>
+                {% for entry in gab.models %}
+                <tr data-board-variant="all" data-rank="{{ entry.rank }}" data-model="{{ entry.model | escape }}" data-company="{{ entry.company | escape }}" data-score="{{ entry.score }}"{% if entry.released and entry.released != "" %} data-released="{{ entry.released | escape }}"{% endif %}{% if entry.new %} data-new="true"{% endif %}{% unless entry.released and entry.released != "" %} data-nodate="true"{% endunless %}>
+                  <td><span class="llm-monthly-rank is-rank-{{ entry.rank }}">{{ entry.rank }}</span></td>
+                  <td class="llm-monthly-model-cell"><a href="{{ gab.url }}" target="_blank" rel="noopener">{{ entry.model }}</a>{% if entry.new %}<span class="llm-monthly-new">新</span>{% endif %}</td>
+                  <td class="llm-monthly-vendor-col">{{ entry.company }}</td>
+                  <td class="llm-monthly-score"><span class="llm-score-num">{{ entry.score }}</span><span class="llm-score-bar" aria-hidden="true"><i style="width: {{ entry.score }}%"></i></span></td>
+                  <td class="llm-monthly-date llm-monthly-date-col">{% if entry.released and entry.released != "" %}{{ entry.released }}{% else %}--{% endif %}</td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          <div class="llm-monthly-export" data-export-card
+               data-cat-label="" data-board-label="{{ gab.title | escape }}"
+               data-metric-label="{{ gab.metric_label | escape }}"
+               data-month-label="{{ monthly.month_label | escape }}" data-as-of="{{ monthly.as_of }}">
+            <span class="llm-monthly-export-title">导出分享图</span>
+            <span class="llm-export-presets" aria-label="快捷区间">
+              <button type="button" data-range="1,{{ gab.models | size }}">全部</button>
+            </span>
+            <span class="llm-monthly-export-range">第
+              <input class="llm-export-start" type="number" min="1" value="1" inputmode="numeric" aria-label="起始名次"> –
+              <input class="llm-export-end" type="number" min="1" value="{{ gab.models | size }}" inputmode="numeric" aria-label="结束名次"> 名
+            </span>
+            <button class="llm-export-btn" type="button">下载 PNG</button>
+            <span class="llm-monthly-export-msg" aria-live="polite"></span>
+          </div>
+        </article>
+        {% endif %}
       </div>
     </section>
     {% endfor %}

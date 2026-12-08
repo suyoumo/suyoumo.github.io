@@ -579,6 +579,10 @@ $llm-radius-ctl: 10px;
   margin: 0 auto;
 }
 
+.llm-monthly-page.has-three-boards .llm-monthly-shell {
+  width: min(calc(100% - 36px), 1780px);
+}
+
 .llm-monthly-topline {
   display: flex;
   align-items: center;
@@ -846,6 +850,17 @@ $llm-radius-ctl: 10px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+
+  &.is-three-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .llm-monthly-grid.is-three-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .llm-monthly-card {
@@ -855,7 +870,15 @@ $llm-radius-ctl: 10px;
   background: $llm-card;
   box-shadow: $llm-shadow-rest;
 
-  &.is-domestic .llm-monthly-eyebrow { color: $primary; }
+  &.is-domestic .llm-monthly-eyebrow,
+  &.is-game-bench .llm-monthly-eyebrow { color: $primary; }
+
+  &.is-game-bench .llm-monthly-card-head h2 a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover { color: $primary; }
+  }
 }
 
 .llm-monthly-card-head {
@@ -2956,7 +2979,8 @@ $llm-radius-ctl: 10px;
     span { display: none; }
   }
 
-  .llm-monthly-grid {
+  .llm-monthly-grid,
+  .llm-monthly-grid.is-three-cols {
     grid-template-columns: 1fr;
     gap: 14px;
   }

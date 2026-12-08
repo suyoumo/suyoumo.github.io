@@ -43,9 +43,15 @@
     return (page && page.classList.contains('show-post-trained')) ? 'full' : 'ex';
   }
 
+  function cardRows(card) {
+    var variantRows = card.querySelectorAll('tbody tr[data-board-variant="' + activeVariant() + '"]');
+    if (variantRows.length) return variantRows;
+    return card.querySelectorAll('tbody tr[data-board-variant="all"]');
+  }
+
   function rowsOf(card) {
     return Array.prototype.map.call(
-      card.querySelectorAll('tbody tr[data-board-variant="' + activeVariant() + '"]'),
+      cardRows(card),
       function (tr) {
         return {
           rank: parseInt(tr.dataset.rank, 10),
@@ -277,11 +283,12 @@
     ctx.textAlign = 'left';
     ctx.fillStyle = SUB;
     ctx.font = '600 23px ' + FONT;
-    ctx.fillText('得分 = 对局得分率（win rate）· ' + meta.asOf + ' 快照', PAD, fy);
+    var footerMetric = meta.metricLabel || '对局得分率（win rate）';
+    ctx.fillText('得分 = ' + footerMetric + ' · ' + meta.asOf + ' 快照', PAD, fy);
     ctx.fillStyle = ACCENT_DEEP;
     ctx.font = '800 22px ' + FONT;
     ctx.textAlign = 'left';
-    ctx.fillText('suyoumo.github.io/llm-leaderboard', PAD, fy + 38);
+    ctx.fillText(meta.siteUrl || 'suyoumo.github.io/llm-leaderboard', PAD, fy + 38);
 
     return canvas;
   }
@@ -319,7 +326,8 @@
       var btn = bar.querySelector('.llm-export-btn');
       if (!card || !msg || !startEl || !endEl || !btn) return;
 
-      var total = card.querySelectorAll('tbody tr[data-board-variant="' + activeVariant() + '"]').length;
+      var total = cardRows(card).length;
+      var minExport = Math.min(MIN_EXPORT, total);
       startEl.max = total;
       endEl.max = total;
       if (total < 30) endEl.value = Math.max(1, total);
@@ -346,8 +354,8 @@
           return;
         }
         if (start > end) { var t = start; start = end; end = t; }
-        if (end - start + 1 < MIN_EXPORT) {
-          say('每次至少导出 ' + MIN_EXPORT + ' 名（当前 ' + (end - start + 1) + ' 名）', true);
+        if (end - start + 1 < minExport) {
+          say('每次至少导出 ' + minExport + ' 名（当前 ' + (end - start + 1) + ' 名）', true);
           return;
         }
 
@@ -356,14 +364,18 @@
         var catKey = panel ? panel.dataset.monthlyPanel : 'board';
         var month = (bar.dataset.monthLabel || '').replace(/\s+/g, '');
         var board = bar.dataset.boardLabel || '';
+        var metricLabel = bar.dataset.metricLabel || '';
+        var isGameBench = board.indexOf('3DGameAgentBench') !== -1;
         var meta = {
           title: month + ' · ' + (bar.dataset.catLabel || '') + board,
-          subtitle: '第 ' + start + '–' + end + ' 名 · 对局得分率 · 共 ' + rows.length + ' 名',
+          subtitle: '第 ' + start + '–' + end + ' 名 · ' + (metricLabel || '对局得分率') + ' · 共 ' + rows.length + ' 名',
+          metricLabel: metricLabel,
+          siteUrl: isGameBench ? '3dgameagentbench.github.io' : 'suyoumo.github.io/llm-leaderboard',
           start: start,
           asOf: bar.dataset.asOf || ''
         };
-        var filename = 'llm-board-' + month + '-' + catKey + '-' +
-          (board.indexOf('国产') !== -1 ? 'domestic' : 'global') + '-' + start + '-' + end + '.png';
+        var boardSlug = isGameBench ? '3dgameagentbench' : (board.indexOf('国产') !== -1 ? 'domestic' : 'global');
+        var filename = 'llm-board-' + month + '-' + catKey + '-' + boardSlug + '-' + start + '-' + end + '.png';
         download(drawCard(meta, rows), filename);
         say('已导出 ' + filename);
       });
