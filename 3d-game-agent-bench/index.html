@@ -1,121 +1,17 @@
 ---
-layout: game_agent_bench
-title: 3DGameAgentBench
+layout: null
 permalink: /3d-game-agent-bench/
-excerpt: 世界首个面向 Three.js 3D 游戏长程生成的 benchmark。
 ---
-
-<section class="game-agent-hero" aria-labelledby="game-agent-title">
-  <div class="game-agent-mesh" aria-hidden="true">
-    <i class="game-agent-mesh-ring game-agent-mesh-ring-1"></i>
-    <i class="game-agent-mesh-ring game-agent-mesh-ring-2"></i>
-    <i class="game-agent-mesh-ring game-agent-mesh-ring-3"></i>
-    <i class="game-agent-mesh-ring game-agent-mesh-ring-4"></i>
-    <i class="game-agent-mesh-ring game-agent-mesh-ring-5"></i>
-    <i class="game-agent-mesh-axis game-agent-mesh-axis-1"></i>
-    <i class="game-agent-mesh-axis game-agent-mesh-axis-2"></i>
-    <i class="game-agent-mesh-axis game-agent-mesh-axis-3"></i>
-    <b class="game-agent-mesh-node game-agent-mesh-node-1"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-2"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-3"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-4"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-5"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-6"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-7"></b>
-    <b class="game-agent-mesh-node game-agent-mesh-node-8"></b>
-  </div>
-  <div class="game-agent-hero-inner">
-    <div class="game-agent-hero-copy" data-reveal>
-      <a class="game-agent-status" href="#contribute"><span></span> 正在招募试玩标注同学 <b aria-hidden="true">→</b></a>
-      <p class="game-agent-hero-kicker">3DGameAgentBench / PRIVATE RESEARCH PREVIEW</p>
-      <h1 id="game-agent-title">The world's first benchmark for <em>long-horizon 3D game generation.</em></h1>
-      <p class="game-agent-hero-lead">面向 <strong>Three.js 3D 游戏</strong>，衡量 AI agent 能否在连续需求中持续构建、修改，并守住已经成立的玩法。</p>
-      <div class="game-agent-hero-actions">
-        <a class="game-agent-button game-agent-button-primary" href="#join">参与供题 <span aria-hidden="true">→</span></a>
-        <a class="game-agent-button game-agent-button-secondary" href="#preview">了解 benchmark <span aria-hidden="true">↓</span></a>
-        <a class="game-agent-button game-agent-button-guess" href="https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/" target="_blank" rel="noopener">🎮 长程游戏试玩 🔥 <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="game-agent-hero-meta" aria-label="Benchmark focus">
-        <span>THREE.JS</span>
-        <span>ITERATIVE GENERATION</span>
-        <span>VERIFIABLE BEHAVIOR</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="game-agent-signal" aria-hidden="true">
-  <div class="game-agent-section-shell">
-    <span><b>01</b> BUILD PLAYABLE WORLDS</span>
-    <span><b>02</b> CHANGE THEM OVER TIME</span>
-    <span><b>03</b> VERIFY WHAT STILL HOLDS</span>
-  </div>
-</div>
-
-<section class="game-agent-evidence" id="preview" aria-labelledby="preview-heading">
-  <div class="game-agent-section-shell">
-    <div class="game-agent-section-head game-agent-evidence-head" data-reveal>
-      <div>
-        <p class="game-agent-eyebrow">PRIVATE PREVIEW</p>
-        <h2 id="preview-heading">天下苦大模型刷榜久矣。</h2>
-      </div>
-      <p>我们的愿景是构建一个真正困难的长程游戏生成 benchmark——不是跑几道简单题，而是让模型在连续多轮的需求中反复构建、修改 Three.js 3D 游戏，同时守住每一轮已经成立的玩法。只有真正强的模型才能撑住这种长程压力。</p>
-      <p>我们测试的是各家模型在自家 harness 下的最强形态：GLM-5.3 + ZCode、Opus 5 + Claude Code、Kimi K3 + Kimi CLI、GPT-5.6 + Codex、DeepSeek-V4-Pro + DSH、Qwen3.8 正式版 + QoderCLI-CN、MiniMax 新模型 + MiniMax Code、小米新模型 + 小米 CLI。每个组合都是模型 + 自家工具链的天花板。</p>
-      <p>所有题目从零构建，不存在题目泄露、答案泄露。模型无法靠刷题拿分，只能靠真实能力过关。题库分为<strong>开源集</strong>和<strong>闭源集</strong>两部分——闭源集专门防止模型只把开源题库刷熟了、闭源题一窍不通，狠狠打击刷榜选手。</p>
-      <p>我们希望在大模型评测领域，知名的社区 benchmark 不仅有国外社区做的 Terminal-Bench、SWE-bench、Agent Last Exam，还有纯国内社区发起、做出真正影响力的 <strong>3DGameAgentBench</strong>。</p>
-    </div>
-    <div class="game-agent-preview-grid">
-      <figure class="game-agent-preview-card" data-reveal>
-        <div class="game-agent-preview-image-wrap"><img src="{{ site.baseurl }}/assets/images/3d-game-agent-bench/assessment-queue.jpg" alt="3D game evaluation runs in a restricted benchmark preview" /></div>
-        <figcaption><span>RESTRICTED VIEW / 01</span><b>Long-horizon runs</b></figcaption>
-      </figure>
-      <figure class="game-agent-preview-card" data-reveal>
-        <div class="game-agent-preview-image-wrap"><img src="{{ site.baseurl }}/assets/images/3d-game-agent-bench/assessment-trace.jpg" alt="3D game evaluation trace in a restricted benchmark preview" /></div>
-        <figcaption><span>RESTRICTED VIEW / 02</span><b>Behavior review</b></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="game-agent-contribute" id="contribute">
-  <div class="game-agent-section-shell game-agent-contribute-grid">
-    <div class="game-agent-contribute-copy" data-reveal>
-      <p class="game-agent-eyebrow">OPEN CALL / ANNOTATORS</p>
-      <h2>参与进来，构建中国社区发起的游戏领域的 Terminal-Bench！</h2>
-      <p>我们正在招募 3D 游戏长程任务的试玩标注同学。你不需要了解平台内部实现，也不需要安装我们的系统；只需实际游玩生成的 3D 游戏，按评分点记录结果即可。</p>
-      <p class="game-agent-contribute-note">理解需求后，打磨一道题大约需要 <b>4–5 小时</b>；全程使用你自己的大模型额度（GPT-5.6、Opus 5 或 Fable 5 等均可）。</p>
-      <div class="game-agent-deliverables" aria-label="Submission deliverables">
-        <span>题目文档</span>
-        <span>每轮 HTML</span>
-        <span>末轮复核视频</span>
-      </div>
-      <a class="game-agent-text-link" href="#join">扫码联系 <span aria-hidden="true">→</span></a>
-    </div>
-    <ol class="game-agent-contribute-steps" data-reveal>
-      <li><span>01</span><div><b>Design the arc</b></div></li>
-      <li><span>02</span><div><b>Generate every round</b></div></li>
-      <li><span>03</span><div><b>Review and submit</b><p>按评分点实际游玩并记录结果，提交单文件 HTML 与末轮复核视频。</p></div></li>
-    </ol>
-  </div>
-  <div class="game-agent-section-shell">
-    <div class="game-agent-join" id="join" data-reveal>
-      <div class="game-agent-join-qr">
-        <img src="{{ site.baseurl }}/assets/images/3d-game-agent-bench/join-contribute.png" alt="飞书二维码，扫码加入 3DGameAgentBench 造题" />
-        <p>飞书扫码，备注“3DGameAgentBench 造题”</p>
-      </div>
-      <div class="game-agent-join-copy">
-        <p class="game-agent-join-title">扫码后请直接发送以下信息：</p>
-        <ul>
-          <li><b>背景与学历</b><span>你的专业背景、学校与学历。</span></li>
-          <li><b>感兴趣的 3D 游戏</b><span>喜欢或想造的 3D 游戏类型与参考作品。</span></li>
-          <li><b>大模型造游戏经历</b><span>是否用过大模型生成游戏，过程和效果如何。</span></li>
-          <li><b>论文与研究经历</b><span>发表过的论文或相关研究经历（如有）。</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="game-agent-footer">
-  <div class="game-agent-section-shell"><span>3DGameAgentBench</span><span>PRIVATE RESEARCH PREVIEW / 2026</span></div>
-</footer>
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting to 3DGameAgentBench…</title>
+    <link rel="canonical" href="https://3dgameagentbench.github.io/" />
+    <meta http-equiv="refresh" content="0; url=https://3dgameagentbench.github.io/" />
+    <script>window.location.replace("https://3dgameagentbench.github.io/");</script>
+  </head>
+  <body>
+    <p>Redirecting to <a href="https://3dgameagentbench.github.io/">https://3dgameagentbench.github.io/</a>…</p>
+  </body>
+</html>
