@@ -204,7 +204,7 @@ hr {
   position: sticky;
   top: 14px;
   z-index: 100;
-  width: min(1080px, calc(100% - 32px));
+  width: min(1320px, calc(100% - 32px));
   margin: 14px auto 0;
   padding: 0;
   border: 1px solid rgba(25, 25, 24, 0.1);
@@ -218,10 +218,10 @@ hr {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   height: 56px;
   max-width: none;
-  padding: 0 10px 0 20px;
+  padding: 0 12px 0 18px;
   min-width: 0;
 }
 
@@ -251,6 +251,7 @@ hr {
   flex: 0 1 auto;
   align-items: center;
   justify-content: flex-end;
+  justify-content: safe flex-end;
   gap: 2px;
   min-width: 0;
   overflow-x: auto;
@@ -264,9 +265,9 @@ hr {
   a {
     flex: 0 0 auto;
     color: $gray;
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     font-weight: 500;
-    padding: 7px 13px;
+    padding: 7px 10px;
     border-radius: 999px;
     transition: all 0.2s ease;
     text-decoration: none;
@@ -4501,6 +4502,7 @@ html[data-bench-lang="zh"] .bench-task-full .bench-lang-zh {
 }
 
 .bench-header {
+  width: min(1380px, calc(100% - 32px));
   background: rgba(255, 255, 255, 0.9);
 }
 
@@ -4564,8 +4566,8 @@ html[data-bench-lang="zh"] .bench-task-full .bench-lang-zh {
 
 .bench-nav a,
 .bench-language-toggle {
-  font-size: 0.9rem;
-  padding: 12px 12px;
+  font-size: 0.86rem;
+  padding: 9px 10px;
 }
 
 .bench-nav-recruit {
