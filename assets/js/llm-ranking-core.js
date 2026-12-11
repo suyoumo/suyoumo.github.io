@@ -6,11 +6,15 @@ window.LLMCore = (function () {
   }
 
   function benchMeta(board) {
-    var labels = {}, cat = {};
+    var labels = {}, cat = {}, weights = {};
     (board.categories || []).forEach(function (c) {
-      (c.columns || []).forEach(function (col) { labels[col.key] = col.label; cat[col.key] = c.name; });
+      (c.columns || []).forEach(function (col) {
+        labels[col.key] = col.label;
+        cat[col.key] = c.name;
+        if (col.weight) weights[col.key] = Number(col.weight);
+      });
     });
-    return { labels: labels, cat: cat };
+    return { labels: labels, cat: cat, weights: weights };
   }
 
   function collections(board, labels) {
@@ -58,7 +62,9 @@ window.LLMCore = (function () {
     return m;
   }
 
-  function computeRanking(sm, keys, min) {
+  function computeRanking(sm, keys, min, weights) {
+    weights = weights || {};
+    var weightOf = function (bk) { return weights[bk] > 0 ? weights[bk] : 1; };
     var mks = Object.keys(sm), br = {}, brPercentile = {};
     var minModelsPerBench = 4;
     keys.forEach(function (bk) {
@@ -100,8 +106,9 @@ window.LLMCore = (function () {
         totalOpponents[mkA]++; totalOpponents[mkB]++;
         var winsA = 0, winsB = 0;
         sharedBench.forEach(function (bk) {
-          if (sm[mkA][bk] > sm[mkB][bk]) winsA++;
-          else if (sm[mkB][bk] > sm[mkA][bk]) winsB++;
+          var weight = weightOf(bk);
+          if (sm[mkA][bk] > sm[mkB][bk]) winsA += weight;
+          else if (sm[mkB][bk] > sm[mkA][bk]) winsB += weight;
         });
         var scoreA, scoreB;
         if (winsA > winsB) { wins[mkA]++; losses[mkB]++; matchPoints[mkA] += 1; scoreA = 1; scoreB = 0; }
@@ -115,9 +122,15 @@ window.LLMCore = (function () {
     }
     var results = [];
     qualifiedMks.forEach(function (mk) {
-      var percentiles = [];
-      validKeys.forEach(function (bk) { if (brPercentile[bk].hasOwnProperty(mk)) percentiles.push(brPercentile[bk][mk]); });
-      var avg = percentiles.reduce(function (s, v) { return s + v; }, 0) / percentiles.length;
+      var percentiles = [], weightedSum = 0, totalWeight = 0;
+      validKeys.forEach(function (bk) {
+        if (brPercentile[bk].hasOwnProperty(mk)) {
+          percentiles.push(brPercentile[bk][mk]);
+          weightedSum += brPercentile[bk][mk] * weightOf(bk);
+          totalWeight += weightOf(bk);
+        }
+      });
+      var avg = weightedSum / totalWeight;
       var p = mk.split('|');
       var opp = totalOpponents[mk] || 0;
       results.push({ company: p[0], model: p[1], mk: mk, avg: avg, cnt: percentiles.length, wins: wins[mk], draws: draws[mk], losses: losses[mk], scoreRate: opp > 0 ? matchPoints[mk] / opp : 0, elo: elo[mk] });

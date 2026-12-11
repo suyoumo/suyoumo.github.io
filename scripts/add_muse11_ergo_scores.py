@@ -759,10 +759,10 @@ NEW_MODELS = {
 NEW_BENCHMARKS = {
     'frontier_physics': ('Knowledge & Reasoning', 'FrontierPhysics', ('overall', 'general')),
     'vials_aa': ('Knowledge & Reasoning', 'VIALS-AA', ('overall', 'general')),
-    'ai_swe': ('Coding Agent', 'AI SWE (FMR-Bench)', ('overall', 'code')),
-    'ai_swe_ultra_long_horizon': ('Coding Agent', 'AI SWE Ultra Long Horizon', ('overall', 'code')),
-    'ai_swe_code_quality': ('Coding Agent', 'AI SWE Code Quality', ('overall', 'code')),
-    'frontier_ml': ('Knowledge & Reasoning', 'FrontierML', ('overall', 'general')),
+    'ai_swe': ('Coding Agent', 'AI SWE (FMR-Bench)', ()),
+    'ai_swe_ultra_long_horizon': ('Coding Agent', 'AI SWE Ultra Long Horizon', ()),
+    'ai_swe_code_quality': ('Coding Agent', 'AI SWE Code Quality', ()),
+    'frontier_ml': ('Knowledge & Reasoning', 'FrontierML', ()),
     'ai_swe_time_per_task_minutes': (
         'Coding Agent', 'AI SWE Time per Task (minutes, lower is better)', ()),
     'ai_swe_cost_per_task_usd': (

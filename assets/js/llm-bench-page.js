@@ -9,7 +9,7 @@
 
     var key = new URLSearchParams(window.location.search).get('b') || '';
     var meta = C.benchMeta(board);
-    var benchLabels = meta.labels, benchCat = meta.cat;
+    var benchLabels = meta.labels, benchCat = meta.cat, benchWeights = meta.weights;
 
     var notFound = function () {
       root.innerHTML = '<div class="bp-hero"><h1>未找到 benchmark</h1>' +
@@ -92,9 +92,9 @@
     var boardQualified = { 'Overall': {}, 'Code': {}, 'General': {} };
     var boardQualifiedFull = { 'Overall': {}, 'Code': {}, 'General': {} };
     ['Overall', 'Code', 'General'].forEach(function (n) {
-      var rd = C.computeRanking(sm, collections[n].keys, collections[n].minBench);
+      var rd = C.computeRanking(sm, collections[n].keys, collections[n].minBench, benchWeights);
       rd.results.forEach(function (r, i) { boardQualified[n][r.mk] = i + 1; });
-      var rf = C.computeRanking(smFull, collections[n].keys, collections[n].minBench);
+      var rf = C.computeRanking(smFull, collections[n].keys, collections[n].minBench, benchWeights);
       rf.results.forEach(function (r, i) { boardQualifiedFull[n][r.mk] = i + 1; });
     });
     var badgesFor = function (mk) {

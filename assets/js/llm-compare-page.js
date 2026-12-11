@@ -8,7 +8,7 @@
     try { board = JSON.parse(dataEl.textContent); } catch (err) { return; }
 
     var meta = C.benchMeta(board);
-    var benchLabels = meta.labels;
+    var benchLabels = meta.labels, benchWeights = meta.weights;
     var collections = C.collections(board, benchLabels);
     // The "#N" beside each option follows the main board's default view
     // (post-trained models hidden). Post-trained models are still selectable,
@@ -16,12 +16,12 @@
     var sm = C.scoreMap(board.rows, { skipPostTrained: true });
     var smFull = C.scoreMap(board.rows);
     var ptSet = C.postTrainedSet(board.rows);
-    var overallRank = C.computeRanking(sm, collections.Overall.keys, collections.Overall.minBench);
+    var overallRank = C.computeRanking(sm, collections.Overall.keys, collections.Overall.minBench, benchWeights);
     var validKeys = overallRank.validKeys;
     var rankOf = {};
     overallRank.results.forEach(function (r, i) { rankOf[r.mk] = { rank: i + 1, r: r }; });
     (function () {
-      var rf = C.computeRanking(smFull, collections.Overall.keys, collections.Overall.minBench);
+      var rf = C.computeRanking(smFull, collections.Overall.keys, collections.Overall.minBench, benchWeights);
       rf.results.forEach(function (r, i) { if (!rankOf[r.mk]) rankOf[r.mk] = { rank: i + 1, r: r, full: true }; });
     })();
 

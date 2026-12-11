@@ -54,7 +54,12 @@ def score_map(rows, skip_post_trained=False):
     return scores, meta
 
 
-def compute_ranking(scores, keys, min_bench):
+def compute_ranking(scores, keys, min_bench, weights=None):
+    weights = weights or {}
+
+    def weight_of(bench):
+        return weights.get(bench, 1) if weights.get(bench, 1) > 0 else 1
+
     models = list(scores)
     bench_rank = {}
     bench_pct = {}
@@ -105,8 +110,10 @@ def compute_ranking(scores, keys, min_bench):
                 continue
             total_opponents[mk_a] += 1
             total_opponents[mk_b] += 1
-            wins_a = sum(scores[mk_a][bench] > scores[mk_b][bench] for bench in shared)
-            wins_b = sum(scores[mk_b][bench] > scores[mk_a][bench] for bench in shared)
+            wins_a = sum(weight_of(bench) for bench in shared
+                         if scores[mk_a][bench] > scores[mk_b][bench])
+            wins_b = sum(weight_of(bench) for bench in shared
+                         if scores[mk_b][bench] > scores[mk_a][bench])
             if wins_a > wins_b:
                 wins[mk_a] += 1
                 losses[mk_b] += 1
@@ -183,14 +190,19 @@ def render_entry(entry):
 def render_monthly(board, previous):
     collections = board['collections']
     labels = {column['key'] for category in board['categories'] for column in category['columns']}
+    weights = {
+        column['key']: float(column['weight'])
+        for category in board['categories'] for column in category['columns']
+        if column.get('weight')
+    }
     sections = {}
     for key in ('overall', 'code', 'general'):
         config = collections[key]
         keys = [bench for bench in config['keys'] if bench in labels]
         full_scores, meta = score_map(board['rows'])
         ex_scores, _ = score_map(board['rows'], skip_post_trained=True)
-        full_results = compute_ranking(full_scores, keys, config['min_bench'])
-        ex_results = compute_ranking(ex_scores, keys, config['min_bench'])
+        full_results = compute_ranking(full_scores, keys, config['min_bench'], weights)
+        ex_results = compute_ranking(ex_scores, keys, config['min_bench'], weights)
         full_top = full_results[:50]
         ex_top = ex_results[:50]
         global_entries = [make_entry(r, i + 1, meta) for i, r in enumerate(full_top)]

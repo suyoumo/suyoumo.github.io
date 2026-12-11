@@ -15,7 +15,7 @@
     }
 
     var meta = C.benchMeta(board);
-    var benchLabels = meta.labels, benchCat = meta.cat;
+    var benchLabels = meta.labels, benchCat = meta.cat, benchWeights = meta.weights;
     var collections = C.collections(board, benchLabels);
     var setOf = {};
     Object.keys(collections).forEach(function (n) { setOf[n] = {}; collections[n].keys.forEach(function (k) { setOf[n][k] = true; }); });
@@ -57,7 +57,7 @@
 
     var rankData = {};
     ['Overall', 'Code', 'General'].forEach(function (n) {
-      rankData[n] = C.computeRanking(sm, collections[n].keys, collections[n].minBench);
+      rankData[n] = C.computeRanking(sm, collections[n].keys, collections[n].minBench, benchWeights);
     });
 
     html += '<div class="mp-tiles">';
