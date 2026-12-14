@@ -496,6 +496,14 @@ sources:
   label: Amazon Ergo report
   short_label: Amazon Ergo
   url: https://www.amazon.science/
+- id: gpt63_astra
+  label: GPT-6.3 Astra report
+  short_label: GPT-6.3 Astra
+  url: https://openai.com
+- id: deepseek_v41_flash_1214
+  label: DeepSeek-V4.1-Flash-1214 report
+  short_label: DeepSeek-V4.1-Flash-1214
+  url: https://api-docs.deepseek.com/
 categories:
 - name: Coding Agent
   columns:
@@ -843,6 +851,8 @@ categories:
     label: AI SWE Time per Task (minutes, lower is better)
   - key: ai_swe_cost_per_task_usd
     label: AI SWE Cost per Task (USD, lower is better)
+  - key: vals_code_migration_v1_1
+    label: Vals Code Migration v1.1
 - name: General Agent
   columns:
   - key: terminal_bench_science_0_1
@@ -1258,6 +1268,10 @@ categories:
   - key: 3d_game_agent_bench
     label: 3DGameAgentBench
     weight: 2
+  - key: aa_intelligence_index_v5_0_2
+    label: AA Intelligence Index v5.0.2
+  - key: julius_deepfinance
+    label: Julius DeepFinance
 - name: Knowledge & Reasoning
   columns:
   - key: onemilia
@@ -1492,6 +1506,10 @@ categories:
     label: VIALS-AA
   - key: frontier_ml
     label: FrontierML
+  - key: math_open_internal
+    label: Math Open Problems (Internal)
+  - key: thu_research_math
+    label: THU-ResearchMath
 - name: Long Context
   columns:
   - key: mrcr_v2_128k
@@ -12569,6 +12587,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     swe_verified:
     - value: '74.0'
@@ -12696,6 +12716,9 @@ rows:
     critpt:
     - value: '4'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '22'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     terminal_bench_4_0_aa:
     - value: '0'
@@ -31097,6 +31120,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     scicode:
     - value: '57.0'
@@ -31113,7 +31138,7 @@ rows:
       source_label: Grok 4.7 Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1633'
+    - value: '1630'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     cursorbench_4_0:
@@ -31159,6 +31184,9 @@ rows:
     critpt:
     - value: '34'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '18'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '20'
@@ -31261,6 +31289,10 @@ rows:
     web_dev_arena:
     - value: '1640'
       source_label: WebDevArena
+      source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '34'
+      source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
 - company: xAI
   model: Grok 4.6 High
@@ -35657,7 +35689,7 @@ rows:
     - value: '69.0'
       source_label: Artificial Analysis (GLM-5.4)
       source_url: https://artificialanalysis.ai
-    - value: '69'
+    - value: '70'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     terminal_bench_4_1_cheating_adjusted:
@@ -35696,6 +35728,10 @@ rows:
     web_dev_arena:
     - value: '1688'
       source_label: WebDevArena
+      source_url: https://artificialanalysis.ai
+    frontier_physics:
+    - value: '2'
+      source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
 - company: Tencent
   model: Hunyuan 4 Preview
@@ -37433,6 +37469,10 @@ rows:
     url: https://suyoumo.github.io/assets/images/llm-reports/ernie-5.5-flash-preview/1.png
   - label: MiniMax-M4 report
     url: https://suyoumo.github.io/assets/images/llm-reports/minimax-m4/1.png
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
+  - label: DeepSeek-V4.1-Flash-1214 report
+    url: https://api-docs.deepseek.com/
   scores:
     hle:
     - value: 42.6/44.0*
@@ -37560,6 +37600,9 @@ rows:
     - value: '13'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '11.3'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     kimi_code_bench_v3_long_horizon:
     - value: '51.5'
       source_label: Kimi K3.1 Pro report
@@ -37587,6 +37630,9 @@ rows:
     - value: '69.3'
       source_label: Kimi K3.1 Pro report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/kimi-k3.1-pro/1.png
+    - value: '74.9'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     hle_tools:
     - value: '58.8'
       source_label: Kimi K3.1 Pro report
@@ -37720,6 +37766,9 @@ rows:
     critpt:
     - value: '25'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '24'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '27'
@@ -37872,6 +37921,9 @@ rows:
     - value: '32'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '39.2'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_marathon_mmversion:
     - value: '29.2'
       source_label: MiniMax-M4 report
@@ -37984,6 +38036,18 @@ rows:
     - value: '1659'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '44'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    swe_sweep_provider_harness:
+    - value: '4.9'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    thu_research_math:
+    - value: '42.7'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
 - company: DeepSeek
   model: DeepSeek-V4.1-Flash
   mode: ''
@@ -39189,6 +39253,12 @@ rows:
     url: https://www.amazon.science/
   - label: 3DGameAgentBench
     url: https://3dgameagentbench.github.io/
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
+  - label: GPT-6.3 Astra report
+    url: https://openai.com
+  - label: DeepSeek-V4.1-Flash-1214 report
+    url: https://api-docs.deepseek.com/
   scores:
     terminal_bench_4_0:
     - value: '60'
@@ -39251,6 +39321,12 @@ rows:
     - value: '61.2'
       source_label: Amazon Ergo report
       source_url: https://www.amazon.science/
+    - value: '63.3'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    - value: '63.3'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     osworld_2_1:
     - value: '81.8'
       source_label: Claude Opus 5.5 report
@@ -39267,6 +39343,9 @@ rows:
     - value: '87.2'
       source_label: Claude Fable 5.2 report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/claude-fable-5.2/1.png
+    - value: '87.2'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     chartography_tools:
     - value: '89.0'
       source_label: Claude Opus 5.5 report
@@ -39275,7 +39354,7 @@ rows:
       source_label: Kimi K3.1 Pro report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/kimi-k3.1-pro/1.png
     automation_bench_aa:
-    - value: '70'
+    - value: '71'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     - value: '69.5'
@@ -39316,12 +39395,15 @@ rows:
     - value: '4'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '4.2'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     mmmu_pro:
     - value: '88'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1794'
+    - value: '1790'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     - value: '1797'
@@ -39350,6 +39432,9 @@ rows:
     - value: '70.1'
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
+    - value: '68.6'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     vals_finance_agent_v2:
     - value: '58.6'
       source_label: Gemini 4 Argon report
@@ -39632,6 +39717,9 @@ rows:
     - value: '68'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '32'
+      source_label: Artificial Analysis (CritPt v1)
+      source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '28'
       source_label: Artificial Analysis
@@ -39655,6 +39743,9 @@ rows:
     - value: '47'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '46.9'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     code2video_aa:
     - value: '1536'
       source_label: Artificial Analysis
@@ -39784,13 +39875,22 @@ rows:
     - value: '65.8'
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
-    - value: '59'
+    - value: '57'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '65.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    - value: '66.4'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_sweep_provider_harness:
     - value: '10.1'
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
+    - value: '10.1'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_sweep_mini_swe_harness:
     - value: '3.6'
       source_label: Gemini 4 Neon report
@@ -39962,6 +40062,30 @@ rows:
     - value: '42.1'
       source_label: 3DGameAgentBench
       source_url: https://3dgameagentbench.github.io/
+    frontiercode:
+    - value: '52'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    aa_intelligence_index_v5_0_2:
+    - value: '59.1'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    vals_code_migration_v1_1:
+    - value: '80.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    julius_deepfinance:
+    - value: '54.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    internal_data_science_tasks:
+    - value: '38.9'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    thu_research_math:
+    - value: '81.3'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
 - company: Anthropic
   model: Claude Sonnet 5.5
   mode: Max with fallback
@@ -39985,6 +40109,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: Gemini 4 Neon report
     url: https://deepmind.google/models/evals-methodology/gemini-4-neon
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     scicode:
     - value: '61'
@@ -40019,7 +40145,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1810'
+    - value: '1805'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     hle_tools:
@@ -40060,6 +40186,9 @@ rows:
     critpt:
     - value: '59'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '31'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '42'
@@ -40163,6 +40292,10 @@ rows:
     - value: '1289'
       source_label: AgentArena
       source_url: https://agent-arena.com
+    frontiercode:
+    - value: '46'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
 - company: Anthropic
   model: Claude Haiku 5.5
   mode: Max
@@ -40184,6 +40317,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: Muse Ember 1.1 report
     url: https://ai.meta.com/
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     scicode:
     - value: '55'
@@ -40228,6 +40363,9 @@ rows:
     critpt:
     - value: '44'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '19'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '35'
@@ -40331,7 +40469,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1570'
+    - value: '1568'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     terminal_bench_4_1_cheating_adjusted:
@@ -40381,6 +40519,10 @@ rows:
     - value: '57.0'
       source_label: Muse Ember 1.1 report
       source_url: https://ai.meta.com/
+    frontiercode:
+    - value: '42'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
 - company: OpenAI
   model: GPT-6.1 Sol
   mode: ''
@@ -41086,6 +41228,8 @@ rows:
     url: https://ai.meta.com/
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     scicode:
     - value: '55'
@@ -41127,6 +41271,9 @@ rows:
     critpt:
     - value: '43'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '19'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '26'
@@ -41326,6 +41473,10 @@ rows:
     web_dev_arena:
     - value: '1578'
       source_label: WebDevArena
+      source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '42'
+      source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
 - company: InclusionAI
   model: Ling-3.1-Flash
@@ -41844,6 +41995,8 @@ rows:
     url: https://agent-arena.com
   - label: WebDevArena
     url: https://artificialanalysis.ai
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     terminal_bench_4_0_aa:
     - value: '57.1'
@@ -41936,12 +42089,15 @@ rows:
     - value: '56'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '33'
+      source_label: Artificial Analysis (CritPt v1)
+      source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '22'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     automation_bench_aa:
-    - value: '71'
+    - value: '72'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase_pct:
@@ -41996,6 +42152,10 @@ rows:
     - value: '1723'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '46'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
 - company: Meta
   model: Muse Wonder
   mode: Max
@@ -42015,6 +42175,8 @@ rows:
     url: https://deepmind.google/models/evals-methodology/gemini-4-neon
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     terminal_bench_4_0_aa:
     - value: '52.0'
@@ -42107,12 +42269,15 @@ rows:
     - value: '51'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '28'
+      source_label: Artificial Analysis (CritPt v1)
+      source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '22'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     automation_bench_aa:
-    - value: '68'
+    - value: '69'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase_pct:
@@ -42202,6 +42367,10 @@ rows:
     web_dev_arena:
     - value: '1644'
       source_label: WebDevArena
+      source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '45'
+      source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
 - company: Meta
   model: Muse Glimmer
@@ -42481,11 +42650,11 @@ rows:
       source_label: Artificial Analysis (MiniMax-M3.1-Flash comparison)
       source_url: https://suyoumo.github.io/assets/images/llm-reports/minimax-m3.1-flash/10.png
     gdpval_aa_v2:
-    - value: '1470'
+    - value: '1469'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1475'
+    - value: '1472'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     terminal_bench_4_1_cheating_adjusted:
@@ -42512,6 +42681,10 @@ rows:
     - value: '23.2'
       source_label: 3DGameAgentBench
       source_url: https://3dgameagentbench.github.io/
+    frontiercode:
+    - value: '39'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
 - company: SH_AI_Lab
   model: Atria Dawn
   domestic: true
@@ -42917,6 +43090,10 @@ rows:
     url: https://www.amazon.science/
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
+  - label: DeepSeek-V4.1-Flash-1214 report
+    url: https://api-docs.deepseek.com/
   scores:
     terminal_bench_4_0:
     - value: '67'
@@ -42939,6 +43116,9 @@ rows:
     - value: '35.7'
       source_label: Amazon Ergo report
       source_url: https://www.amazon.science/
+    - value: '38.1'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     kimi_code_bench_v3_long_horizon:
     - value: '61.2'
       source_label: Kimi K3.1 Pro report
@@ -42963,13 +43143,16 @@ rows:
       source_label: Kimi K3.1 Pro report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/kimi-k3.1-pro/1.png
     gdpval_aa_v2:
-    - value: '1858'
+    - value: '1860'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     osworld_2_1:
     - value: '79.6'
       source_label: Kimi K3.1 Pro report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/kimi-k3.1-pro/1.png
+    - value: '79.6'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     hle_tools:
     - value: '70.0'
       source_label: Kimi K3.1 Pro report
@@ -42987,7 +43170,7 @@ rows:
       source_label: Kimi K3.1 Pro report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/kimi-k3.1-pro/1.png
     aa_briefcase:
-    - value: '1671'
+    - value: '1664'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     - value: '1672'
@@ -43170,6 +43353,9 @@ rows:
     - value: '50'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '25'
+      source_label: Artificial Analysis (CritPt v1)
+      source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '38'
       source_label: Artificial Analysis
@@ -43265,6 +43451,9 @@ rows:
     - value: '68'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '68.2'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_marathon_mmversion:
     - value: '39.2'
       source_label: MiniMax-M4 report
@@ -43423,6 +43612,18 @@ rows:
     - value: '1680'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '47'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    swe_sweep_provider_harness:
+    - value: '2.9'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    thu_research_math:
+    - value: '53.9'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
 - company: OpenAI
   model: GPT-6.1 Terra
   mode: Max
@@ -43442,6 +43643,8 @@ rows:
     url: https://deepmind.google/models/evals-methodology/gemini-4-neon
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
   scores:
     gdpval_aa_v2_pct:
     - value: '1733'
@@ -43511,6 +43714,9 @@ rows:
     - value: '68'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '28'
+      source_label: Artificial Analysis (CritPt v1)
+      source_url: https://artificialanalysis.ai
     aa_omniscience_non_hallucination:
     - value: '65'
       source_label: Artificial Analysis
@@ -43540,7 +43746,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     terminal_bench_4_1_cheating_adjusted:
-    - value: '57'
+    - value: '59'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     frontier_physics:
@@ -43571,6 +43777,10 @@ rows:
     - value: '1690'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    frontiercode:
+    - value: '36'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
 - company: InclusionAI
   model: Ling-3.1-Flash-1019
   mode: ''
@@ -43581,6 +43791,8 @@ rows:
   - label: Ling 3.1 Flash 1019 report
     url: https://suyoumo.github.io/assets/images/llm-reports/ling-3.1-flash-1019/8.png
   - label: Artificial Analysis
+    url: https://artificialanalysis.ai
+  - label: Artificial Analysis (CritPt v1)
     url: https://artificialanalysis.ai
   scores:
     hle:
@@ -43593,6 +43805,9 @@ rows:
     critpt:
     - value: '39'
       source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '26'
+      source_label: Artificial Analysis (CritPt v1)
       source_url: https://artificialanalysis.ai
     mlcr_aa:
     - value: '15'
@@ -43715,7 +43930,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1515'
+    - value: '1513'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     terminal_bench_4_1_cheating_adjusted:
@@ -46345,7 +46560,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1444'
+    - value: '1443'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     nl2repo:
@@ -47182,7 +47397,7 @@ rows:
       source_label: Ling-3.2-Flash report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/ling-3.2-flash/1.png
     aa_briefcase:
-    - value: '1534'
+    - value: '1533'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -47427,7 +47642,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     gdpval_aa_v2:
-    - value: '1810'
+    - value: '1809'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     gdp_pdf:
@@ -47502,7 +47717,7 @@ rows:
       source_label: Qwen4
       source_url: https://qwen.ai/blog?id=qwen4
     aa_briefcase:
-    - value: '1684'
+    - value: '1679'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     mlcr_aa:
@@ -47598,7 +47813,7 @@ rows:
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
     aa_briefcase:
-    - value: '1566'
+    - value: '1562'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     terminal_bench_4_0_aa:
@@ -47712,6 +47927,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: 3DGameAgentBench
     url: https://3dgameagentbench.github.io/
+  - label: GPT-6.3 Astra report
+    url: https://openai.com
   scores:
     agents_last_exam:
     - value: '77.6'
@@ -47881,6 +48098,14 @@ rows:
     - value: '55.3'
       source_label: 3DGameAgentBench
       source_url: https://3dgameagentbench.github.io/
+    kernelgen_1p:
+    - value: '39.0'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    math_open_internal:
+    - value: '41.9'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
 - company: OpenAI
   model: GPT-6.2 Sol
   mode: Max reasoning effort
@@ -47902,6 +48127,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: 3DGameAgentBench
     url: https://3dgameagentbench.github.io/
+  - label: DeepSeek-V4.1-Flash-1214 report
+    url: https://api-docs.deepseek.com/
   scores:
     agents_last_exam:
     - value: '73.0'
@@ -47911,6 +48138,9 @@ rows:
     - value: '68'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '67.1'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     aa_intelligence_index_v5_0_1:
     - value: '57.3'
       source_label: GPT-6.2 Astra and Sol report
@@ -47978,10 +48208,16 @@ rows:
     - value: '60'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '61.5'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_sweep_provider_harness:
     - value: '8.3'
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
+    - value: '11.6'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_sweep_mini_swe_harness:
     - value: '11.6'
       source_label: Gemini 4 Neon report
@@ -48027,7 +48263,7 @@ rows:
       source_label: GPT-6.2 Astra and Sol report
       source_url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
     aa_briefcase:
-    - value: '1611'
+    - value: '1607'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -48155,7 +48391,7 @@ rows:
       source_label: MiniMax-M4 report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/minimax-m4/1.png
     gdpval_aa_v2:
-    - value: '1551'
+    - value: '1549'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     frontier_physics:
@@ -48182,6 +48418,14 @@ rows:
     - value: '55.0'
       source_label: 3DGameAgentBench
       source_url: https://3dgameagentbench.github.io/
+    osworld_2_1:
+    - value: '75.5'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    thu_research_math:
+    - value: '86.2'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
 - company: Anthropic
   model: Claude Fable 5.2
   mode: Max
@@ -48199,6 +48443,10 @@ rows:
     url: https://agent-arena.com
   - label: TextArena
     url: https://text-arena.com
+  - label: Artificial Analysis (CritPt v1)
+    url: https://artificialanalysis.ai
+  - label: GPT-6.3 Astra report
+    url: https://openai.com
   scores:
     agents_last_exam:
     - value: '72.8'
@@ -48211,6 +48459,9 @@ rows:
     - value: '70.2'
       source_label: Amazon Ergo report
       source_url: https://www.amazon.science/
+    - value: '74.6'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     aa_intelligence_index_v5_0_1:
     - value: '64.6'
       source_label: GPT-6.2 Astra and Sol report
@@ -48219,10 +48470,16 @@ rows:
     - value: '49'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '48.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     harvey_lab_aa:
     - value: '7'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '7.2'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     gdpval_v2_internal:
     - value: '44.8'
       source_label: GPT-6.2 Astra and Sol report
@@ -48236,7 +48493,7 @@ rows:
       source_label: GPT-6.2 Astra and Sol report
       source_url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
     aa_briefcase:
-    - value: '1779'
+    - value: '1776'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     - value: '1783'
@@ -48273,8 +48530,11 @@ rows:
     - value: '77'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '35'
+      source_label: Artificial Analysis (CritPt v1)
+      source_url: https://artificialanalysis.ai
     gdpval_aa_v2:
-    - value: '1830'
+    - value: '1833'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_3d_pct:
@@ -48293,6 +48553,9 @@ rows:
     - value: '62'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '65.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     swe_marathon_mmversion:
     - value: '73.3'
       source_label: MiniMax-M4 report
@@ -48432,6 +48695,30 @@ rows:
     - value: '1502'
       source_label: TextArena
       source_url: https://text-arena.com
+    frontiercode:
+    - value: '56'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    vals_index:
+    - value: '70.4'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    aa_intelligence_index_v5_0_2:
+    - value: '64.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    vals_code_migration_v1_1:
+    - value: '85.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    julius_deepfinance:
+    - value: '62.0'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    internal_data_science_tasks:
+    - value: '43.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
 - company: Google
   model: Gemini 4 Neon
   mode: High
@@ -48443,6 +48730,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: MiniMax-M4 report
     url: https://suyoumo.github.io/assets/images/llm-reports/minimax-m4/1.png
+  - label: GPT-6.3 Astra report
+    url: https://openai.com
   scores:
     aa_intelligence_index_v5_0_1:
     - value: '61'
@@ -48452,6 +48741,9 @@ rows:
     - value: '70.9'
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
+    - value: '69.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     cursorbench_4_1:
     - value: '65.4'
       source_label: Gemini 4 Neon report
@@ -48463,10 +48755,16 @@ rows:
     - value: '65'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '61.2'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     frontiercode_2_0:
     - value: '44'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '44.4'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     swe_sweep_provider_harness:
     - value: '39.0'
       source_label: Gemini 4 Neon report
@@ -48491,6 +48789,9 @@ rows:
     - value: '70'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '70.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     hle_diamond:
     - value: '71'
       source_label: Artificial Analysis
@@ -48535,7 +48836,7 @@ rows:
       source_label: Gemini 4 Neon report
       source_url: https://deepmind.google/models/evals-methodology/gemini-4-neon
     aa_briefcase:
-    - value: '1697'
+    - value: '1692'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -48574,6 +48875,9 @@ rows:
     - value: '6'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '5.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
     swe_marathon_mmversion:
     - value: '58.3'
       source_label: MiniMax-M4 report
@@ -48670,6 +48974,18 @@ rows:
     - value: '25'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    aa_intelligence_index_v5_0_2:
+    - value: '61.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    vals_code_migration_v1_1:
+    - value: '75.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    internal_data_science_tasks:
+    - value: '45.7'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
 - company: Anthropic
   model: Claude Fable 5.2
   mode: High
@@ -48751,7 +49067,7 @@ rows:
     url: https://artificialanalysis.ai
   scores:
     aa_briefcase:
-    - value: '1478'
+    - value: '1476'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -48819,6 +49135,8 @@ rows:
     url: https://agent-arena.com
   - label: WebDevArena
     url: https://artificialanalysis.ai
+  - label: DeepSeek-V4.1-Flash-1214 report
+    url: https://api-docs.deepseek.com/
   scores:
     frontiercode_2_0:
     - value: '33.0'
@@ -48834,6 +49152,9 @@ rows:
     - value: '56'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '56.6'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     program_bench:
     - value: '40.0'
       source_label: MiniMax-M4 report
@@ -48846,6 +49167,9 @@ rows:
     - value: '80.0'
       source_label: MiniMax-M4 report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/minimax-m4/1.png
+    - value: '80.0'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     swe_marathon_mmversion:
     - value: '44.0'
       source_label: MiniMax-M4 report
@@ -48943,7 +49267,7 @@ rows:
       source_label: MiniMax-M4 report
       source_url: https://suyoumo.github.io/assets/images/llm-reports/minimax-m4/1.png
     aa_briefcase:
-    - value: '1629'
+    - value: '1627'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -48962,6 +49286,9 @@ rows:
     - value: '43'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '42.9'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
     critpt:
     - value: '49'
       source_label: Artificial Analysis
@@ -48990,6 +49317,18 @@ rows:
     - value: '1731'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    frontier_physics:
+    - value: '5'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    swe_sweep_provider_harness:
+    - value: '3.9'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    thu_research_math:
+    - value: '44.3'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
 - company: Meta
   model: Muse Ember 1.1
   mode: Max
@@ -49012,7 +49351,7 @@ rows:
       source_label: Muse Ember 1.1 report
       source_url: https://ai.meta.com/
     aa_briefcase:
-    - value: '1571'
+    - value: '1568'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -49099,6 +49438,10 @@ rows:
     - value: '1642'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    mlcr_aa:
+    - value: '23'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
 - company: Amazon
   model: Amazon Ergo
   mode: ''
@@ -49118,7 +49461,7 @@ rows:
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_briefcase:
-    - value: '1630'
+    - value: '1629'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     - value: '1615'
@@ -49243,7 +49586,7 @@ rows:
     url: https://qwen.ai/blog?id=qwen4
   scores:
     aa_briefcase:
-    - value: '1485'
+    - value: '1486'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
     aa_omniscience_accuracy:
@@ -49378,6 +49721,152 @@ rows:
     - value: '27'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+- company: OpenAI
+  model: GPT-6.3 Astra
+  mode: Max
+  released: '2026-12-14'
+  sources:
+  - label: Artificial Analysis
+    url: https://artificialanalysis.ai
+  - label: GPT-6.3 Astra report
+    url: https://openai.com
+  scores:
+    aa_briefcase:
+    - value: '1753'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    aa_omniscience_accuracy:
+    - value: '65'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    aa_omniscience_non_hallucination:
+    - value: '36'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    automation_bench_aa:
+    - value: '76'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    critpt:
+    - value: '72'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    frontiercode_2_0:
+    - value: '48'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '48.4'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    frontier_physics:
+    - value: '35'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    gdp_pdf:
+    - value: '32'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    hle_diamond:
+    - value: '74'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    harvey_lab_aa:
+    - value: '18'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '17.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    mka_climb_wsr:
+    - value: '56'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    terminal_bench_4_1_cheating_adjusted:
+    - value: '66'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '67.3'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    terminal_bench_science_0_1:
+    - value: '83'
+      source_label: Artificial Analysis
+      source_url: https://artificialanalysis.ai
+    - value: '78.9'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    vals_index:
+    - value: '71.7'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    aa_intelligence_index_v5_0_2:
+    - value: '64.0'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    vals_code_migration_v1_1:
+    - value: '89.6'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    julius_deepfinance:
+    - value: '64.7'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    internal_data_science_tasks:
+    - value: '51.0'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    kernelgen_1p:
+    - value: '60.8'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    math_open_internal:
+    - value: '67.3'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+- company: OpenAI
+  model: GPT-6.3 Astra
+  mode: Persistent (24h)
+  released: '2026-12-14'
+  sources:
+  - label: GPT-6.3 Astra report
+    url: https://openai.com
+  scores:
+    kernelgen_1p:
+    - value: '76.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+    math_open_internal:
+    - value: '78.5'
+      source_label: GPT-6.3 Astra report
+      source_url: https://openai.com
+- company: DeepSeek
+  model: DeepSeek-V4.1-Flash-1214
+  mode: ''
+  released: '2026-12-14'
+  sources:
+  - label: DeepSeek-V4.1-Flash-1214 report
+    url: https://api-docs.deepseek.com/
+  scores:
+    terminal_bench_4_1_cheating_adjusted:
+    - value: '61.1'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    terminal_bench_science_0_1:
+    - value: '46.5'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    swe_sweep_provider_harness:
+    - value: '13.1'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    osworld_2_1:
+    - value: '83.3'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
+    thu_research_math:
+    - value: '65.7'
+      source_label: DeepSeek-V4.1-Flash-1214 report
+      source_url: https://api-docs.deepseek.com/
 collections:
   overall:
     label: ' 综合'
