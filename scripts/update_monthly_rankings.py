@@ -148,7 +148,7 @@ def compute_ranking(scores, keys, min_bench, weights=None):
 
 
 def is_new(released):
-    return bool(released and released.startswith('2026-12'))
+    return bool(released and released.startswith('2027-01'))
 
 
 def make_entry(result, rank, meta, global_rank=None):
