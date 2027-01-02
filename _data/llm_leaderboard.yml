@@ -520,6 +520,10 @@ sources:
   label: Claude Sonnet 5.6 report
   short_label: Sonnet 5.6
   url: https://www.anthropic.com/
+- id: grok5
+  label: Grok 5 report
+  short_label: Grok 5
+  url: https://x.ai/news/grok-5
 categories:
 - name: Coding Agent
   columns:
@@ -883,6 +887,10 @@ categories:
     label: FrontierCode 2.0 Main
   - key: tinker_bench_aa
     label: TinkerBench-AA
+  - key: codebench_4_1
+    label: CodeBench 4.1
+  - key: teslabench
+    label: TeslaBench
 - name: General Agent
   columns:
   - key: terminal_bench_science_0_1
@@ -1334,6 +1342,18 @@ categories:
     label: ATLAS-Finance-AA
   - key: deeprsi_v1_1
     label: DeepRSI v1.1
+  - key: gdpx_v1_0
+    label: GDPx 1.0
+  - key: frontierrsi_v1_2
+    label: FrontierRSI v1.2 (max 150)
+  - key: dayjob_finance
+    label: 'DAYJOB: Finance'
+  - key: latchbio_suite
+    label: LatchBio Suite
+  - key: benchbench_protocols
+    label: BenchBench-Protocols
+  - key: deepcve
+    label: DeepCVE
 - name: Knowledge & Reasoning
   columns:
   - key: onemilia
@@ -31093,11 +31113,16 @@ rows:
   sources:
   - label: Artificial Analysis
     url: https://artificialanalysis.ai
+  - label: Grok 5 report
+    url: https://x.ai/news/grok-5
   scores:
     aa_briefcase:
     - value: '1822'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '1822'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_omniscience_accuracy:
     - value: '49'
       source_label: Artificial Analysis
@@ -31126,6 +31151,9 @@ rows:
     - value: '60'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '60.2'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     mlcr_aa:
     - value: '45'
       source_label: Artificial Analysis
@@ -31134,10 +31162,76 @@ rows:
     - value: '68'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '67.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     terminal_bench_science_0_1:
     - value: '79'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '78.6'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    aa_intelligence_index_v5_1:
+    - value: '60'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    gdpx_v1_0:
+    - value: '30'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    codebench_4_1:
+    - value: '67.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    teslabench:
+    - value: '85.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    swe_marathon:
+    - value: '85.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierswe_v2:
+    - value: '71.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierrsi_v1_2:
+    - value: '83.44'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    apex_agents:
+    - value: '84.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    officeqa_pro_v2:
+    - value: '78.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    dayjob_finance:
+    - value: '51.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    julius_deepfinance:
+    - value: '63.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    harvey_lab_2_0:
+    - value: '2186'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    latchbio_suite:
+    - value: '45.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    benchbench_protocols:
+    - value: '64.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    deepcve:
+    - value: '58.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
 - company: xAI
   model: Grok 5
   mode: High
@@ -31209,6 +31303,8 @@ rows:
     url: https://artificialanalysis.ai
   - label: Artificial Analysis (Agent Index)
     url: https://artificialanalysis.ai
+  - label: Grok 5 report
+    url: https://x.ai/news/grok-5
   scores:
     scicode:
     - value: '57.0'
@@ -31228,6 +31324,9 @@ rows:
     - value: '1629'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '1628'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     cursorbench_4_0:
     - value: '46.3'
       source_label: Grok 4.7 Artificial Analysis
@@ -31303,6 +31402,9 @@ rows:
     - value: '13'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '13.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     frontiercode_2_0:
     - value: '29'
       source_label: Artificial Analysis
@@ -31314,6 +31416,9 @@ rows:
     - value: '23'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '23.2'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_lcr_v1_1:
     - value: '77'
       source_label: Artificial Analysis
@@ -31359,6 +31464,9 @@ rows:
     - value: '32'
       source_label: Artificial Analysis (Agent Index)
       source_url: https://artificialanalysis.ai
+    - value: '25.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     frontier_physics:
     - value: '6'
       source_label: Artificial Analysis
@@ -31415,6 +31523,62 @@ rows:
     - value: '1641'
       source_label: WebDevArena
       source_url: https://artificialanalysis.ai
+    aa_intelligence_index_v5_1:
+    - value: '34'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    gdpx_v1_0:
+    - value: '4'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    codebench_4_1:
+    - value: '48.6'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    teslabench:
+    - value: '68.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierswe_v2:
+    - value: '29.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierrsi_v1_2:
+    - value: '27.52'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    apex_agents:
+    - value: '70.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    officeqa_pro_v2:
+    - value: '51.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    dayjob_finance:
+    - value: '26.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    julius_deepfinance:
+    - value: '34.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    harvey_lab_2_0:
+    - value: '1590'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    latchbio_suite:
+    - value: '34.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    benchbench_protocols:
+    - value: '53.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    deepcve:
+    - value: '44.6'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
 - company: xAI
   model: Grok 4.6 High
   mode: ''
@@ -39659,6 +39823,8 @@ rows:
     url: https://www.anthropic.com/
   - label: TextArena
     url: https://text-arena.com
+  - label: Grok 5 report
+    url: https://x.ai/news/grok-5
   scores:
     terminal_bench_4_0:
     - value: '60'
@@ -39739,6 +39905,9 @@ rows:
     - value: '58.7'
       source_label: Claude Opus 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '59.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     osworld_2_1:
     - value: '81.8'
       source_label: Claude Opus 5.5 report
@@ -39845,6 +40014,9 @@ rows:
     - value: '1787.4'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '1786'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     chartography:
     - value: '64.4'
       source_label: Claude Sonnet 5.5 report
@@ -39919,6 +40091,9 @@ rows:
     - value: '62.3'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '62.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     vibe_code_bench_v1_1:
     - value: '90.3'
       source_label: Gemini 4 Argon report
@@ -40005,6 +40180,9 @@ rows:
     - value: '72.5'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '72.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     program_bench:
     - value: '70.5'
       source_label: Muse Wonder report
@@ -40151,6 +40329,9 @@ rows:
     - value: '73.5'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '73.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     handbook_md:
     - value: '41.5'
       source_label: Kimi K3.1 Pro report
@@ -40177,6 +40358,9 @@ rows:
     - value: '67.9'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '67.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     gpqa_diamond:
     - value: '93.9'
       source_label: Kimi K3.1 Pro report
@@ -40428,6 +40612,9 @@ rows:
     - value: '69.2'
       source_label: Claude Opus 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '59.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     swe_sweep_provider_harness:
     - value: '10.1'
       source_label: Gemini 4 Neon report
@@ -40616,6 +40803,9 @@ rows:
     - value: '54.8'
       source_label: GPT-6.3 Astra report
       source_url: https://openai.com
+    - value: '54.8'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     internal_data_science_tasks:
     - value: '38.9'
       source_label: GPT-6.3 Astra report
@@ -40703,10 +40893,16 @@ rows:
     - value: '2031'
       source_label: Claude Opus 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '2031'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_intelligence_index_v5_1:
     - value: '55'
       source_label: Claude Opus 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '55'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     computational_materials_internal:
     - value: '46.3'
       source_label: Claude Opus 5.6 report
@@ -40755,6 +40951,34 @@ rows:
     - value: '55.66'
       source_label: 3DGameAgentBench
       source_url: https://3dgameagentbench.github.io/
+    gdpx_v1_0:
+    - value: '12'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    codebench_4_1:
+    - value: '58.1'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    teslabench:
+    - value: '79.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierrsi_v1_2:
+    - value: '51.90'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    dayjob_finance:
+    - value: '42.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    benchbench_protocols:
+    - value: '60.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    deepcve:
+    - value: '45.8'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
 - company: Anthropic
   model: Claude Sonnet 5.5
   mode: Max with fallback
@@ -50305,6 +50529,8 @@ rows:
     url: https://www.anthropic.com/
   - label: TextArena
     url: https://text-arena.com
+  - label: Grok 5 report
+    url: https://x.ai/news/grok-5
   scores:
     aa_intelligence_index_v5_0_1:
     - value: '61'
@@ -50343,6 +50569,9 @@ rows:
     - value: '65.2'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '65.2'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     frontiercode_2_0:
     - value: '44'
       source_label: Artificial Analysis
@@ -50392,6 +50621,9 @@ rows:
     - value: '70.5'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '71.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     hle_diamond:
     - value: '71'
       source_label: Artificial Analysis
@@ -50399,6 +50631,9 @@ rows:
     - value: '71.3'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '71.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     mka_climb_wsr:
     - value: '56.5'
       source_label: Gemini 4 Neon report
@@ -50445,6 +50680,9 @@ rows:
     - value: '1690.7'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '1691'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_omniscience_accuracy:
     - value: '60'
       source_label: Artificial Analysis
@@ -50613,10 +50851,16 @@ rows:
     - value: '58.3'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '58.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     frontierswe_v2:
     - value: '62.4'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '62.4'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     automation_bench_aa_v1_5:
     - value: '89.3'
       source_label: Ling 3.3 Flash report
@@ -50634,6 +50878,9 @@ rows:
     - value: '82.9'
       source_label: Ling 3.3 Flash report
       source_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+    - value: '82.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_omniscience_hallucination_rate:
     - value: '14.4'
       source_label: Ling 3.3 Flash report
@@ -50659,6 +50906,9 @@ rows:
     - value: '1719'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '1719'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_intelligence_index_v5_1:
     - value: '59'
       source_label: Claude Opus 5.6 report
@@ -50666,6 +50916,9 @@ rows:
     - value: '59'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '59'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     healthbench_pro:
     - value: '75.1'
       source_label: Claude Opus 5.6 report
@@ -50724,6 +50977,42 @@ rows:
     - value: '59.08'
       source_label: 3DGameAgentBench
       source_url: https://3dgameagentbench.github.io/
+    gdpx_v1_0:
+    - value: '10'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    codebench_4_1:
+    - value: '65.4'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    teslabench:
+    - value: '81.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierrsi_v1_2:
+    - value: '53.76'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    officeqa_pro_v2:
+    - value: '78.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    dayjob_finance:
+    - value: '50.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    latchbio_suite:
+    - value: '43.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    benchbench_protocols:
+    - value: '64.8'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    deepcve:
+    - value: '50.5'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
 - company: Anthropic
   model: Claude Fable 5.2
   mode: High
@@ -51840,11 +52129,16 @@ rows:
     url: https://text-arena.com
   - label: 3DGameAgentBench
     url: https://3dgameagentbench.github.io/
+  - label: Grok 5 report
+    url: https://x.ai/news/grok-5
   scores:
     aa_briefcase:
     - value: '1748'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '1747'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_omniscience_accuracy:
     - value: '65'
       source_label: Artificial Analysis
@@ -51883,6 +52177,9 @@ rows:
     - value: '74'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '73.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     harvey_lab_aa:
     - value: '18'
       source_label: Artificial Analysis
@@ -51910,6 +52207,9 @@ rows:
     - value: '67.3'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '66.2'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     terminal_bench_science_0_1:
     - value: '83'
       source_label: Artificial Analysis
@@ -51923,6 +52223,9 @@ rows:
     - value: '78.9'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '82.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     vals_index:
     - value: '71.7'
       source_label: GPT-6.3 Astra report
@@ -51939,6 +52242,9 @@ rows:
     - value: '64.7'
       source_label: GPT-6.3 Astra report
       source_url: https://openai.com
+    - value: '64.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     internal_data_science_tasks:
     - value: '51.0'
       source_label: GPT-6.3 Astra report
@@ -51969,6 +52275,9 @@ rows:
     - value: '1996'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '1996'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_intelligence_index_v5_1:
     - value: '61'
       source_label: Claude Opus 5.6 report
@@ -51976,6 +52285,9 @@ rows:
     - value: '61'
       source_label: Claude Sonnet 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '61'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     automation_bench_aa_v1_5:
     - value: '45.0'
       source_label: Claude Opus 5.6 report
@@ -52048,6 +52360,42 @@ rows:
     - value: '48'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    gdpx_v1_0:
+    - value: '29'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    codebench_4_1:
+    - value: '67.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    teslabench:
+    - value: '82.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    swe_marathon:
+    - value: '81.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierrsi_v1_2:
+    - value: '80.41'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    apex_agents:
+    - value: '79.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    officeqa_pro_v2:
+    - value: '74.4'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    dayjob_finance:
+    - value: '48.3'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    latchbio_suite:
+    - value: '41.2'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
 - company: OpenAI
   model: GPT-6.3 Astra
   mode: Persistent (24h)
@@ -52755,6 +53103,8 @@ rows:
     url: https://text-arena.com
   - label: WebDevArena
     url: https://artificialanalysis.ai
+  - label: Grok 5 report
+    url: https://x.ai/news/grok-5
   scores:
     frontiercode_2_0_main:
     - value: '57.6'
@@ -52767,6 +53117,9 @@ rows:
     - value: '74'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '73.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     terminal_bench_science_0_1:
     - value: '79.3'
       source_label: Claude Opus 5.6 report
@@ -52774,14 +53127,23 @@ rows:
     - value: '80'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '80.0'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     harvey_lab_2_0:
     - value: '2219'
       source_label: Claude Opus 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '2219'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_intelligence_index_v5_1:
     - value: '65'
       source_label: Claude Opus 5.6 report
       source_url: https://www.anthropic.com/
+    - value: '65'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     automation_bench_aa_v1_5:
     - value: '63.0'
       source_label: Claude Opus 5.6 report
@@ -52817,6 +53179,9 @@ rows:
     - value: '1757'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '1756'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     aa_inbox_bench:
     - value: '53'
       source_label: Artificial Analysis
@@ -52857,6 +53222,9 @@ rows:
     - value: '76'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    - value: '75.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
     harvey_lab_aa:
     - value: '7'
       source_label: Artificial Analysis
@@ -52893,6 +53261,38 @@ rows:
     - value: '29'
       source_label: Artificial Analysis
       source_url: https://artificialanalysis.ai
+    gdpx_v1_0:
+    - value: '34'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    codebench_4_1:
+    - value: '63.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    teslabench:
+    - value: '82.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    frontierrsi_v1_2:
+    - value: '63.45'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    officeqa_pro_v2:
+    - value: '68.9'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    dayjob_finance:
+    - value: '51.2'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    julius_deepfinance:
+    - value: '77.6'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
+    latchbio_suite:
+    - value: '37.7'
+      source_label: Grok 5 report
+      source_url: https://x.ai/news/grok-5
 - company: Anthropic
   model: Claude Sonnet 5.6
   mode: ''
